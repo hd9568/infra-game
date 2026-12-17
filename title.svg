@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 649 178" shape-rendering="crispEdges">
+<defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="white"/><stop offset=".57" stop-color="#f5fcff"/><stop offset=".58" stop-color="#d2efff"/><stop offset="1" stop-color="#9dcdff"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff3ab"/><stop offset=".59" stop-color="#ffce63"/><stop offset=".60" stop-color="#ffb44c"/><stop offset="1" stop-color="#ff9146"/></linearGradient>
+<path id="one" d="M61 0h24v25h51v19H85v19h60v20H91v8h7v9h10v8h14v7h22v23h-26v-6h-15v-7H91v-8H80v-9h-8v9H61v8H49v7H31v6H3v-22h22v-6h15v-7h11v-9h7V83H3V63h58V44H36v9H11V41h6V28h7V7h23v12h-5v6h19Z"/>
+<path id="two" d="M67 0h26v9h53v18H34v63h-3v23h-6v16h-8v9H0v-21h5v-16h4V9h58ZM44 34h93v16h-9v7h-11v6h-10v5h39v17h-7v10h-9v9h-21v-11h8v-8h-14v45h-9v8H57v-19h21V85H39V68h33v-4H60v-9h24v4h7v-5h9v-5H44Z"/>
+<path id="three" fill-rule="evenodd" d="M14 0h117v63H14ZM36 15v9h72v-9Zm0 22v10h72V37ZM0 70h144v17H82v8h52v16H82v8h62v18H0v-18h59v-8H31v-5H19v8H0v-15h9V89h19v6h31v-8H0Z"/>
+<path id="four" d="M0 1h15v6h12v6h6v21H20v-7H9v-6H0ZM0 42h13v6h12v6h7v20H19v-6H9v-6H0ZM14 82h20v19h-5v15h-6v15h-6v7H0v-18h5v-16h5V94h4ZM53 0h21v14h25V0h21v14h20v16h-20v12h25v16h-21v6h8v7h13v18h-13v13H73v16h49v-9h22v20h-6v8H58v-5h-6V89H36V73h8v-6h8v-9H37V42h16V30H39V14h14ZM74 30v12h25V30ZM77 58v6h-6v6h41v-5h-7v-7ZM73 84v6h39v-6Z" fill-rule="evenodd"/>
+<g id="logo"><use href="#one"/><use href="#two" x="161"/><use href="#three" x="330"/><use href="#four" x="491"/></g>
+</defs>
+<g transform="translate(6 7)">
+<use href="#logo" stroke="#0b1238" stroke-width="11" fill="#0b1238" y="16"/>
+<use href="#logo" fill="#36529c" stroke="#10183a" stroke-width="6" y="9"/>
+<use href="#logo" fill="#0f1741" stroke="#10183a" stroke-width="7"/>
+<use href="#one" fill="url(#ice)"/><use href="#two" x="161" fill="url(#ice)"/><use href="#three" x="330" fill="url(#sun)"/><use href="#four" x="491" fill="url(#sun)"/>
+</g></svg>

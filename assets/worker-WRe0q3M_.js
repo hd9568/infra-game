@@ -1,0 +1,1 @@
+const r=[()=>import("./count-CwmF3zRe.js"),()=>import("./orders-DUwPEziM.js"),()=>import("./reduce-DvwnhHO-.js"),()=>import("./moe-QxyWc577.js")];self.onmessage=async({data:{seq:t,plan:e}})=>{const s={seq:t};try{s.result=(await r[e.id]()).simulate(e)}catch(o){s.error=o.message}self.postMessage(s)};
